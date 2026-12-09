@@ -1,20 +1,20 @@
 {
-  "name": "dagster_pandas",
-  "package": "dagster-pandas",
-  "version": "1.0.0",
-  "title": "مكتبة dagster_pandas — مكتبة dagster_pandas للغة APL للغة APL",
-  "description": "مكتبة dagster_pandas للغة APL. كلمات عربية للغة APL تلف حزمة dagster_pandas.",
-  "entry": "dagster_pandas_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dagster-pandas"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dagster_pandas"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dagster_pandas"
+ "name": "dagster_pandas",
+ "package": "dagster-pandas",
+ "version": "1.0.0",
+ "title": "مكتبة dagster_pandas للغة APL",
+ "description": "مكتبة dagster_pandas للغة APL. كلمات عربية للغة APL تلف حزمة dagster_pandas.",
+ "entry": "dagster_pandas_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dagster-pandas"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dagster_pandas"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dagster_pandas"
 }
